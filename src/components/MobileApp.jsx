@@ -23,6 +23,27 @@ export default function MobileApp({ books }) {
     <div className={styles.page}>
       <MobileHeader />
       <MobileBookList books={sorted} />
+      <footer className={styles.footer}>
+        Cover images © their respective publishers. Book introductions from
+        Wikipedia,{" "}
+        <a
+          href="https://creativecommons.org/licenses/by-sa/4.0/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          CC BY-SA 4.0
+        </a>
+        .
+        <br />
+        As a Bookshop.org affiliate, I may earn a commission if you buy through
+        links on this site.
+        <br />
+        Site created by{" "}
+        <a href="https://gavinhousley.com" target="_blank" rel="noopener noreferrer">
+          Gavin Housley
+        </a>
+        .
+      </footer>
       {selected && (
         <MobileModal book={selected} onClose={() => navigate("/")} />
       )}
