@@ -88,6 +88,22 @@ export default function MobileModal({ book, onClose }) {
               ))}
             </p>
           )}
+          {book.summary && book.wikiUrl && (
+            <p className={styles.source}>
+              Excerpt from{" "}
+              <a href={book.wikiUrl} target="_blank" rel="noopener noreferrer">
+                Wikipedia
+              </a>{" "}
+              ·{" "}
+              <a
+                href="https://creativecommons.org/licenses/by-sa/4.0/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                CC BY-SA 4.0
+              </a>
+            </p>
+          )}
           <div className={styles.actions}>
             <a
               href={book.link}

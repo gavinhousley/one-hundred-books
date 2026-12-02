@@ -88,6 +88,7 @@ function renderBookPage(book, coverUrl) {
       <h1 style="color:#f7f4ee;font-family:Georgia,serif;font-weight:normal">${escapeHtml(book.title)}</h1>
       <p style="color:#ccc;font-family:Georgia,serif;font-style:italic">${escapeHtml(book.author)} &middot; ${escapeHtml(book.country)} &middot; ${eraLabel(book.year)}</p>
       ${book.summary ? `<p style="color:#e5e1d8;font-family:Georgia,serif;line-height:1.6">${escapeHtml(book.summary)}</p>` : ""}
+      ${book.summary && book.wikiUrl ? `<p style="color:#888;font-family:Georgia,serif;font-size:0.72rem">Excerpt from <a href="${book.wikiUrl}" style="color:inherit">Wikipedia</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/" style="color:inherit">CC BY-SA 4.0</a></p>` : ""}
       ${book.link ? `<p><a href="${book.link}" style="color:#f7f4ee">Buy this book from Bookshop.org &rarr;</a></p>` : ""}`;
 
   return template
